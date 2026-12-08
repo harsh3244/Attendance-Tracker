@@ -1,0 +1,6 @@
+{
+  "name": "Student Attendance Tracker",
+  "description": "A comprehensive 5-subject attendance tracking and analytics system for schools and colleges with working days calculations, shortage alerts, and student hover metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
